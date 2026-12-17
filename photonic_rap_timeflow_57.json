@@ -1,0 +1,268 @@
+{
+    "module": "Photonic Rap TimeFlow 57",
+    "bpm": 90.0,
+    "duration_beats": 8,
+    "duration_seconds": 5.3333,
+    "analysis": {
+        "text": "I keep moving through the night and never lose my mind",
+        "tokens": [
+            {
+                "token": "I",
+                "type": "word",
+                "syllables": 1
+            },
+            {
+                "token": "keep",
+                "type": "word",
+                "syllables": 1
+            },
+            {
+                "token": "moving",
+                "type": "word",
+                "syllables": 2
+            },
+            {
+                "token": "through",
+                "type": "word",
+                "syllables": 1
+            },
+            {
+                "token": "the",
+                "type": "word",
+                "syllables": 1
+            },
+            {
+                "token": "night",
+                "type": "word",
+                "syllables": 1
+            },
+            {
+                "token": "and",
+                "type": "word",
+                "syllables": 1
+            },
+            {
+                "token": "never",
+                "type": "word",
+                "syllables": 2
+            },
+            {
+                "token": "lose",
+                "type": "word",
+                "syllables": 1
+            },
+            {
+                "token": "my",
+                "type": "word",
+                "syllables": 1
+            },
+            {
+                "token": "mind",
+                "type": "word",
+                "syllables": 1
+            }
+        ],
+        "total_syllables": 13
+    },
+    "events": [
+        {
+            "word": "I",
+            "syllables": 1,
+            "start_seconds": 0.0,
+            "end_seconds": 0.4103,
+            "duration_seconds": 0.4103,
+            "start_beat": 0.0,
+            "end_beat": 0.6154,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 0.0,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 0.0
+                }
+            ]
+        },
+        {
+            "word": "keep",
+            "syllables": 1,
+            "start_seconds": 0.4103,
+            "end_seconds": 0.8205,
+            "duration_seconds": 0.4103,
+            "start_beat": 0.6154,
+            "end_beat": 1.2308,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 0.4103,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 0.6154
+                }
+            ]
+        },
+        {
+            "word": "moving",
+            "syllables": 2,
+            "start_seconds": 0.8205,
+            "end_seconds": 1.641,
+            "duration_seconds": 0.8205,
+            "start_beat": 1.2308,
+            "end_beat": 2.4615,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 0.8205,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 1.2308
+                },
+                {
+                    "syllable_position": 2,
+                    "onset_seconds": 1.2308,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 1.8462
+                }
+            ]
+        },
+        {
+            "word": "through",
+            "syllables": 1,
+            "start_seconds": 1.641,
+            "end_seconds": 2.0513,
+            "duration_seconds": 0.4103,
+            "start_beat": 2.4615,
+            "end_beat": 3.0769,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 1.641,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 2.4615
+                }
+            ]
+        },
+        {
+            "word": "the",
+            "syllables": 1,
+            "start_seconds": 2.0513,
+            "end_seconds": 2.4615,
+            "duration_seconds": 0.4103,
+            "start_beat": 3.0769,
+            "end_beat": 3.6923,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 2.0513,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 3.0769
+                }
+            ]
+        },
+        {
+            "word": "night",
+            "syllables": 1,
+            "start_seconds": 2.4615,
+            "end_seconds": 2.8718,
+            "duration_seconds": 0.4103,
+            "start_beat": 3.6923,
+            "end_beat": 4.3077,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 2.4615,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 3.6923
+                }
+            ]
+        },
+        {
+            "word": "and",
+            "syllables": 1,
+            "start_seconds": 2.8718,
+            "end_seconds": 3.2821,
+            "duration_seconds": 0.4103,
+            "start_beat": 4.3077,
+            "end_beat": 4.9231,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 2.8718,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 4.3077
+                }
+            ]
+        },
+        {
+            "word": "never",
+            "syllables": 2,
+            "start_seconds": 3.2821,
+            "end_seconds": 4.1026,
+            "duration_seconds": 0.8205,
+            "start_beat": 4.9231,
+            "end_beat": 6.1538,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 3.2821,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 4.9231
+                },
+                {
+                    "syllable_position": 2,
+                    "onset_seconds": 3.6923,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 5.5385
+                }
+            ]
+        },
+        {
+            "word": "lose",
+            "syllables": 1,
+            "start_seconds": 4.1026,
+            "end_seconds": 4.5128,
+            "duration_seconds": 0.4103,
+            "start_beat": 6.1538,
+            "end_beat": 6.7692,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 4.1026,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 6.1538
+                }
+            ]
+        },
+        {
+            "word": "my",
+            "syllables": 1,
+            "start_seconds": 4.5128,
+            "end_seconds": 4.9231,
+            "duration_seconds": 0.4103,
+            "start_beat": 6.7692,
+            "end_beat": 7.3846,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 4.5128,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 6.7692
+                }
+            ]
+        },
+        {
+            "word": "mind",
+            "syllables": 1,
+            "start_seconds": 4.9231,
+            "end_seconds": 5.3333,
+            "duration_seconds": 0.4103,
+            "start_beat": 7.3846,
+            "end_beat": 8.0,
+            "syllable_timing": [
+                {
+                    "syllable_position": 1,
+                    "onset_seconds": 4.9231,
+                    "duration_seconds": 0.4103,
+                    "beat_position": 7.3846
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""PHOTONIC 40x40 — Paquete del Registro Universal Python (Fase 1 Aditiva)."""
+
+from .contract import (
+    UNIVERSAL_CONTRACT_NAME,
+    UNIVERSAL_CONTRACT_VERSION,
+    ContractValidationResult,
+    EthicalRiskLevel,
+    OperationParameterSpec,
+    UniversalContractError,
+    UniversalModuleCategory,
+    UniversalModuleDefinition,
+    UniversalModuleMetadata,
+    UniversalOperationBinding,
+    UniversalOperationDescriptor,
+    UniversalOriginType,
+    UniversalRuntime,
+    load_shared_contract_spec,
+    validate_module_definition,
+    validate_module_id,
+    validate_operation_name,
+    validate_semver,
+)
+from .module58_protection import (
+    MODULE_58_CANONICAL_ID,
+    MODULE_58_CORE_BLOCKED_ACTIONS,
+    MODULE_58_HUMAN_REVIEW_ACTIONS,
+    MODULE_58_NUMBER,
+    MODULE_58_RESERVED_ALIASES,
+    Module58EvaluationOutcome,
+    Module58ProtectionError,
+    Module58ProtectionGuard,
+)
+from .adapters import (
+    LegacyPythonOperationSpec,
+    adapt_central_component,
+    adapt_ethics_58_gateway,
+    adapt_legacy_instance,
+    adapt_python_module,
+)
+from .universal_registry import (
+    UniversalModuleRegistryPy,
+    create_universal_registry_py,
+    universal_registry_py,
+)
+
+__all__ = [
+    "UNIVERSAL_CONTRACT_NAME",
+    "UNIVERSAL_CONTRACT_VERSION",
+    "ContractValidationResult",
+    "EthicalRiskLevel",
+    "OperationParameterSpec",
+    "UniversalContractError",
+    "UniversalModuleCategory",
+    "UniversalModuleDefinition",
+    "UniversalModuleMetadata",
+    "UniversalOperationBinding",
+    "UniversalOperationDescriptor",
+    "UniversalOriginType",
+    "UniversalRuntime",
+    "load_shared_contract_spec",
+    "validate_module_definition",
+    "validate_module_id",
+    "validate_operation_name",
+    "validate_semver",
+    "MODULE_58_CANONICAL_ID",
+    "MODULE_58_CORE_BLOCKED_ACTIONS",
+    "MODULE_58_HUMAN_REVIEW_ACTIONS",
+    "MODULE_58_NUMBER",
+    "MODULE_58_RESERVED_ALIASES",
+    "Module58EvaluationOutcome",
+    "Module58ProtectionError",
+    "Module58ProtectionGuard",
+    "LegacyPythonOperationSpec",
+    "adapt_central_component",
+    "adapt_ethics_58_gateway",
+    "adapt_legacy_instance",
+    "adapt_python_module",
+    "UniversalModuleRegistryPy",
+    "create_universal_registry_py",
+    "universal_registry_py",
+]

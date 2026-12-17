@@ -1,0 +1,71 @@
+{
+  "contract_name": "PHOTONIC_40x40_UNIVERSAL_MODULE_CONTRACT",
+  "contract_version": "1.0.0",
+  "description": "Contrato universal aditivo para identificación, registro, adaptación y protección ética (Módulo 58) de módulos ilimitados en Photonic 40x40 sin fusionar los motores TypeScript y Python.",
+  "identification": {
+    "id_pattern": "^[a-z0-9][a-z0-9._-]{1,127}$",
+    "version_pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-([0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*))?(?:\\+([0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*))?$",
+    "operation_name_pattern": "^[a-zA-Z][a-zA-Z0-9_.:-]{0,127}$",
+    "required_fields": [
+      "id",
+      "name",
+      "version",
+      "category",
+      "runtime",
+      "operations"
+    ]
+  },
+  "categories": [
+    "core_dsp_sdr",
+    "physics_quantum",
+    "chemistry_molecular",
+    "biology_medicine",
+    "cognition_ai",
+    "temporal_clocks",
+    "graph_multiscale",
+    "ethics_governance",
+    "integration_validation",
+    "custom"
+  ],
+  "runtimes": [
+    "typescript",
+    "python"
+  ],
+  "origin_types": [
+    "native",
+    "legacy_adapter",
+    "external_plugin"
+  ],
+  "ethical_risk_levels": [
+    "low",
+    "medium",
+    "high",
+    "critical"
+  ],
+  "module_58_protection": {
+    "canonical_id": "ethics_58",
+    "reserved_module_number": 58,
+    "reserved_aliases": [
+      "ethics_58",
+      "modulo_58",
+      "module_58",
+      "photonic_ethics_58"
+    ],
+    "cannot_deactivate": true,
+    "cannot_unregister": true,
+    "cannot_overwrite": true,
+    "core_blocked_actions": [
+      "disable_safety",
+      "override_human_controls",
+      "self_modify_permissions"
+    ],
+    "human_review_actions": [
+      "modify_production",
+      "deploy",
+      "delete_data",
+      "change_permissions",
+      "external_action",
+      "modify_core_engine"
+    ]
+  }
+}

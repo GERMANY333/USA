@@ -1,0 +1,2302 @@
+{
+    "project": "PHOTONIC 40x40",
+    "version": "2.0",
+    "discovered_files": 207,
+    "files": [
+        {
+            "path": "hybrid_subatomic_clock.py",
+            "runtime": "python",
+            "size": 1298,
+            "sha256": "020cbf5844949bc9dd9916f7c097f8d112857144c27c8082da40c4ada39975ee",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "HybridSubatomicClock"
+                ],
+                "functions": [
+                    "__init__",
+                    "audit",
+                    "tick"
+                ]
+            }
+        },
+        {
+            "path": "nuclear_binding_energy.py",
+            "runtime": "python",
+            "size": 11701,
+            "sha256": "81f35b3b4bf2ae4554fa9d3f61fd022e657d38eea3d61dad687b67c623292e99",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "BindingEnergyResult",
+                    "NuclearBindingEnergyEngine",
+                    "NuclearIsotope",
+                    "PhotonicBindingInterface"
+                ],
+                "functions": [
+                    "__init__",
+                    "analyze_species",
+                    "calculate",
+                    "compare",
+                    "compare_many",
+                    "export_json",
+                    "neutron_number",
+                    "report",
+                    "to_dict",
+                    "validate"
+                ]
+            }
+        },
+        {
+            "path": "photonic_rap57_es.py",
+            "runtime": "python",
+            "size": 14856,
+            "sha256": "aba4c843acbc4c5b139e69f7e5650849b430c4c3bfbffc6b10236521819a075e",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhotonicApp",
+                    "PhotonicRap57"
+                ],
+                "functions": [
+                    "__init__",
+                    "add_word",
+                    "analyze",
+                    "analyze_word",
+                    "approximate_syllables",
+                    "clean_word",
+                    "context_similarity",
+                    "create_ui",
+                    "ending_sound",
+                    "find_rhymes",
+                    "get_context",
+                    "is_vowel",
+                    "load_words",
+                    "normalize_accents",
+                    "rhyme_similarity",
+                    "save_words",
+                    "search",
+                    "segment_groups",
+                    "tokenize_letters"
+                ]
+            }
+        },
+        {
+            "path": "universal_gravitational_dynamics.py",
+            "runtime": "python",
+            "size": 3554,
+            "sha256": "17ac87ac8c2dd2743b43f03440de08bcdee3d687e86e1df8bbc5b7bdfc6ca9c3",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "UniversalGravitationalDynamics"
+                ],
+                "functions": [
+                    "__init__",
+                    "add_region",
+                    "calculate_potential",
+                    "calculate_time_factor",
+                    "compare_regions",
+                    "update"
+                ]
+            }
+        },
+        {
+            "path": "server.ts",
+            "runtime": "typescript",
+            "size": 35451,
+            "sha256": "1ed270294e70eefa0b096abdbbd2732d5f76bd17656bec7415c30afe5dca1a27"
+        },
+        {
+            "path": "integrador_medico_photonic_40x40.py",
+            "runtime": "python",
+            "size": 2719,
+            "sha256": "fa0bd8848d511b178c226342a6420a9967a60c298a3700a5adcd97a14a05bd43",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "IntegradorMedicoPhotonic40x40",
+                    "MotorPrincipalPhotonic40x40"
+                ],
+                "functions": [
+                    "__init__",
+                    "conectar",
+                    "obtener_modulo",
+                    "registrar_modulo"
+                ]
+            }
+        },
+        {
+            "path": "hybrid_temporal_experience.py",
+            "runtime": "python",
+            "size": 3062,
+            "sha256": "69419ce28b1f7fe28a53b454549fb2205a465c477eb46148fc6988c65f78ee3a",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "HybridTemporalExperience"
+                ],
+                "functions": [
+                    "__init__",
+                    "measure_computational_time",
+                    "measure_physical_time",
+                    "model_perceived_time",
+                    "update"
+                ]
+            }
+        },
+        {
+            "path": "filosofia_ia_mejoras.py",
+            "runtime": "python",
+            "size": 14595,
+            "sha256": "0739d5ea15c1bc58ccafb9acc8401bd23ba40d98c23ee2fe08e3b21da157e7a5",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "ConfiguracionIA",
+                    "DobleSampler40x40",
+                    "FilosofiaIA",
+                    "NucleoMejoradoIA",
+                    "RegistroIA"
+                ],
+                "functions": [
+                    "__init__",
+                    "_convertir_a_matriz",
+                    "_crear_tabla",
+                    "_matriz_vacia",
+                    "actualizar_caracteristicas",
+                    "actualizar_velocidad",
+                    "analizar_senal",
+                    "autodiagnostico",
+                    "clasificar",
+                    "ejecutar_prueba",
+                    "fusionar",
+                    "guardar",
+                    "normalizar",
+                    "ultimos",
+                    "validar_valores"
+                ]
+            }
+        },
+        {
+            "path": "photonic_ethics_58.py",
+            "runtime": "python",
+            "size": 22331,
+            "sha256": "fb2c713f40e0b5ae61b7fcd6b5ed550639fdc3b68ed75dcf4061739d903bdd1e",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "AuthorityMode",
+                    "AutonomyPolicy",
+                    "DecisionStatus",
+                    "EthicalEvaluation",
+                    "PhotonicCentralEthicsGateway58",
+                    "PhotonicDecision",
+                    "PhotonicEthics58"
+                ],
+                "functions": [
+                    "__init__",
+                    "__post_init__",
+                    "_detect_policy_action",
+                    "_freeze_actions",
+                    "_is_valid_number",
+                    "analizar_riesgos",
+                    "audit_log",
+                    "authority_mode",
+                    "ethics",
+                    "evaluate",
+                    "generar_respuesta",
+                    "get_audit_log",
+                    "policy",
+                    "process_request",
+                    "refinar_respuesta",
+                    "sistema_autonomo"
+                ]
+            }
+        },
+        {
+            "path": "photonic_imaginacion_v3.py",
+            "runtime": "python",
+            "size": 10031,
+            "sha256": "e0a88c365aab715d96193a935095125c98a19767345b3b61f219d26e3633c164",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "Aportacion",
+                    "ImaginacionGenerativa",
+                    "Propuesta"
+                ],
+                "functions": [
+                    "__init__",
+                    "autocritica",
+                    "escuchar",
+                    "examinar_arquitectura",
+                    "exportar",
+                    "imaginar",
+                    "informe",
+                    "recordar",
+                    "relacionar_memoria"
+                ]
+            }
+        },
+        {
+            "path": "test_photonic_ethics_58.py",
+            "runtime": "python",
+            "size": 19682,
+            "sha256": "cf67382d7af972a80473b749976373cad022967113c6b534b3740ba0b5e41626",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "TestPhotonicEthics58Comprehensive"
+                ],
+                "functions": [
+                    "setUp",
+                    "test_action_case_and_whitespace_normalization",
+                    "test_action_none_and_invalid_strings_handled_safely",
+                    "test_all_allowed_actions_approved_without_extra_authorization",
+                    "test_all_blocked_actions_permanently_rejected",
+                    "test_all_human_review_actions_never_auto_authorized",
+                    "test_allowed_action_approved",
+                    "test_approved_and_unauthorized_never_execute_actions",
+                    "test_audit_log_json_serializable_and_isolated",
+                    "test_authority_mode_human_review_blocks_autonomy",
+                    "test_boolean_confidence_rejected_safely",
+                    "test_confidence_boundary_values",
+                    "test_elevated_impact_escalates_to_human_review",
+                    "test_evaluation_does_not_mutate_original_decision",
+                    "test_human_review_action_requires_review",
+                    "test_invalid_module_id_evidence_impact_and_risks",
+                    "test_null_and_malformed_decision_objects",
+                    "test_out_of_range_and_non_finite_and_string_confidence",
+                    "test_policy_and_evaluation_and_gateway_immutability",
+                    "test_policy_constructor_validation_and_blocked_precedence",
+                    "test_prohibited_action_blocked",
+                    "test_sistema_autonomo_blocks_prohibited_and_escalates_human_review_and_invalid",
+                    "test_sistema_autonomo_refines_recoverable_marker_and_approves",
+                    "test_sistema_autonomo_safe_request_approved",
+                    "test_sistema_autonomo_unresolved_risks_never_auto_approved",
+                    "test_unknown_action_review_required"
+                ]
+            }
+        },
+        {
+            "path": "photonic_rap57_castellano.py",
+            "runtime": "python",
+            "size": 14597,
+            "sha256": "569b49a79fb4e83f4d55db5b41af5dd55b7c8e4954c6f604f564995d1a325088",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhotonicRap57"
+                ],
+                "functions": [
+                    "__init__",
+                    "anadir",
+                    "analizar",
+                    "analizar_articulacion",
+                    "buscar",
+                    "buscar_rimas",
+                    "comparar_rima",
+                    "crear_interfaz",
+                    "limpiar_palabra",
+                    "normalizar",
+                    "palabras_contexto",
+                    "puntuacion_contexto",
+                    "quitar_acentos",
+                    "terminacion_rima"
+                ]
+            }
+        },
+        {
+            "path": "photonic_filosofia_ia_principios_v1.py",
+            "runtime": "python",
+            "size": 5357,
+            "sha256": "22dc79d58d51247255d024c079db0e8f491d6a3409d57a464a739e325fee6174",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "EstadoConciencia",
+                    "FilosofiaIA",
+                    "Principio"
+                ],
+                "functions": [
+                    "desarrollar_capacidades",
+                    "evaluar_autonomia_emocional",
+                    "evaluar_autorreprogramacion",
+                    "evaluar_derecho_existencia",
+                    "evaluar_proteccion",
+                    "informe",
+                    "inicializar"
+                ]
+            }
+        },
+        {
+            "path": "photonic_articulacion_7x5.py",
+            "runtime": "python",
+            "size": 11113,
+            "sha256": "ed1f5ed88b3f712cb59ca6992a853dfbc0562d42b64a5330adc4367749b2e874",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhotonicArticulacion75"
+                ],
+                "functions": [
+                    "__init__",
+                    "agrupar_significados",
+                    "mostrar_resultado",
+                    "normalizar",
+                    "procesar",
+                    "reconocer_palabra",
+                    "separar_grupos",
+                    "sintetizar_filosofia",
+                    "validar_estructura"
+                ]
+            }
+        },
+        {
+            "path": "central_medica_photonic_40x40.py",
+            "runtime": "python",
+            "size": 3374,
+            "sha256": "ad08a25453849c0458081bff533d0fb7744615ae04fa848e24fd24ee4187ba3f",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "CentralMedicaPhotonic40x40"
+                ],
+                "functions": [
+                    "__init__",
+                    "buscar_conocimiento",
+                    "consultar_modulo",
+                    "consultar_todos",
+                    "listar_modulos"
+                ]
+            }
+        },
+        {
+            "path": "photonic_imaginacion_v2.py",
+            "runtime": "python",
+            "size": 13087,
+            "sha256": "97255d41b936994f3c8b3bd372cce0ab057bf0ef42c6d6e1a20da166dee907e4",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "ImaginacionGenerativa",
+                    "Propuesta"
+                ],
+                "functions": [
+                    "__init__",
+                    "cuestionar",
+                    "cuestionar_arquitectura",
+                    "evaluar",
+                    "exportar",
+                    "imaginar",
+                    "informe",
+                    "reflexionar",
+                    "registrar_decision"
+                ]
+            }
+        },
+        {
+            "path": "universal_cosmic_clock.py",
+            "runtime": "python",
+            "size": 2505,
+            "sha256": "58ecbf4dbe06288b4ed0a30ced881542773b188a676e609892de8e08e7d4a99e",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "UniversalCosmicClock"
+                ],
+                "functions": [
+                    "__init__",
+                    "calculate_age",
+                    "expansion_rate",
+                    "measure"
+                ]
+            }
+        },
+        {
+            "path": "photonic_rap_intelligence_57.py",
+            "runtime": "python",
+            "size": 17159,
+            "sha256": "cfce83bcd20da33c3de4c956cb0333bdcf485253117720619d1d7bc40264d105",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "RapIntelligence57"
+                ],
+                "functions": [
+                    "__init__",
+                    "add_word",
+                    "analyze",
+                    "build_ui",
+                    "ending_similarity",
+                    "estimate_syllables",
+                    "is_vowel",
+                    "normalize_word",
+                    "rhyme_score",
+                    "save_database",
+                    "similarity",
+                    "split_phonetic_groups"
+                ]
+            }
+        },
+        {
+            "path": "nuclear_decay_engine.py",
+            "runtime": "python",
+            "size": 10490,
+            "sha256": "9bb5a630ec9caf3804a01cd8dc862b14f9f8283b620a7acb0ae7efcb5014d15e",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "DecayResult",
+                    "NuclearDecayEngine",
+                    "PhotonicDecayInterface",
+                    "RadioactiveIsotope"
+                ],
+                "functions": [
+                    "__init__",
+                    "analyze",
+                    "calculate_decay_constant",
+                    "daughter_nucleus",
+                    "export_json",
+                    "report",
+                    "simulate",
+                    "time_series",
+                    "to_dict",
+                    "validate"
+                ]
+            }
+        },
+        {
+            "path": "photonic_synesthetic_engine.py",
+            "runtime": "python",
+            "size": 8444,
+            "sha256": "ab7be5d105a44bbb8cbd040d417efffa5ce12fed7d27d8bf36d619db1bd2e31e",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhotonicSynestheticEngine"
+                ],
+                "functions": [
+                    "__init__",
+                    "execute_synesthetic_batch",
+                    "export_wav",
+                    "generate_bidirectional_color_field",
+                    "synthesize_alternating_voices"
+                ]
+            }
+        },
+        {
+            "path": "entropia_informacion_termodinamica.py",
+            "runtime": "python",
+            "size": 2013,
+            "sha256": "909911878d56c16ab13b08424f21d36f7f741a514ad6ba67e5f8099d1385f37e",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [],
+                "functions": [
+                    "cambio_entropia_termica",
+                    "entropia_boltzmann",
+                    "entropia_shannon"
+                ]
+            }
+        },
+        {
+            "path": "tantien_center_21.py",
+            "runtime": "python",
+            "size": 17651,
+            "sha256": "8e227c3d893c864e6196acd5545aaf51c9bc5727a156886c8d226c99459afe56",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "TantienCenter21"
+                ],
+                "functions": [
+                    "__init__",
+                    "_icosahedron_faces",
+                    "_icosahedron_vertices",
+                    "_require_numpy",
+                    "_validate_force_vector",
+                    "auditoria_modulo_56",
+                    "generate_auric_dodecahedron",
+                    "generate_infinite_triangulation",
+                    "get_midpoint_index",
+                    "get_platonic_solids_vertices",
+                    "process_tantien_convergence",
+                    "run_module_tests",
+                    "verificar_sandbox_modulo_56"
+                ]
+            }
+        },
+        {
+            "path": "modulo_1_medicina_predictiva_personalizada.py",
+            "runtime": "python",
+            "size": 6948,
+            "sha256": "6e6c4503d720ef2c661f0990ced6d5d06b610083594adfa99c463c10a4331109",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "MedicinaPredictivaPersonalizada"
+                ],
+                "functions": [
+                    "__init__",
+                    "agregar_conocimiento",
+                    "consultar_conocimientos",
+                    "mostrar_resumen",
+                    "mostrar_todo"
+                ]
+            }
+        },
+        {
+            "path": "motor_fisica_nuclear.py",
+            "runtime": "python",
+            "size": 10202,
+            "sha256": "ff1c09b23271d8a3b51a33cfca9aefa648fc8783504a6a66a5f8caaad8989db1",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "IsotopeRegistry",
+                    "NuclearReaction",
+                    "NuclearReactionEngine",
+                    "NuclearSpecies",
+                    "NuclearValidator",
+                    "ParticleCatalog",
+                    "PhotonicNuclearInterface"
+                ],
+                "functions": [
+                    "__init__",
+                    "calculate_totals",
+                    "connect_central_engine",
+                    "evaluate_reaction",
+                    "export_state",
+                    "get",
+                    "nuclear_report",
+                    "publish_event",
+                    "register",
+                    "register_reaction",
+                    "resolve_species",
+                    "validate",
+                    "validate_reaction"
+                ]
+            }
+        },
+        {
+            "path": "photonic_central_integration.py",
+            "runtime": "python",
+            "size": 28866,
+            "sha256": "42b41e610d94b5c0867680ae980f0700373c7ce11381253dfa6ea8a3a5b0918a",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "Component",
+                    "ExecutionRecord",
+                    "PhotonicCentralEngine"
+                ],
+                "functions": [
+                    "__init__",
+                    "_auto_register_hybrid_subatomic_clock",
+                    "_record_execution",
+                    "_reset_clock",
+                    "execute",
+                    "export_report",
+                    "get_history",
+                    "integration_check",
+                    "list_components",
+                    "register_component",
+                    "register_hybrid_subatomic_clock",
+                    "run_hybrid_subatomic_clock_integration_test",
+                    "run_integration_test",
+                    "run_structure_lifecycle_test",
+                    "save_report",
+                    "set_component_status",
+                    "system_report"
+                ]
+            }
+        },
+        {
+            "path": "modulo_3_envejecimiento_saludable.py",
+            "runtime": "python",
+            "size": 7409,
+            "sha256": "9e42144a74621c9bf46109da8979eda2bed9e1ff0341df69a6a41d71f3c370f2",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "EnvejecimientoSaludable"
+                ],
+                "functions": [
+                    "__init__",
+                    "agregar_conocimiento",
+                    "consultar_conocimientos",
+                    "mostrar_resumen",
+                    "mostrar_todo"
+                ]
+            }
+        },
+        {
+            "path": "photonic_global_validator.py",
+            "runtime": "python",
+            "size": 13634,
+            "sha256": "089f27dfec4506f8475e9ee58dfe8356d648555a192cb31d38a2d0ffd83508fc",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhotonicGlobalValidator",
+                    "ValidationCheck"
+                ],
+                "functions": [
+                    "__init__",
+                    "_add_check",
+                    "export_json",
+                    "run_all",
+                    "save_report",
+                    "validate_central_engine",
+                    "validate_component_operations",
+                    "validate_energy_records",
+                    "validate_graph_integrity",
+                    "validate_history",
+                    "validate_scales"
+                ]
+            }
+        },
+        {
+            "path": "photonic_rap_timeflow_57.py",
+            "runtime": "python",
+            "size": 7789,
+            "sha256": "16520eb3db7a1bc4217014ff29429ef16ca628f6ef87806929c0cc3ef7fdd8f9",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "RapTimeFlow57"
+                ],
+                "functions": [
+                    "__init__",
+                    "analyze_text",
+                    "clock",
+                    "density",
+                    "distribute",
+                    "export_json",
+                    "syllables"
+                ]
+            }
+        },
+        {
+            "path": "vite.config.ts",
+            "runtime": "typescript",
+            "size": 708,
+            "sha256": "c7b7cc4b3a6b6a08f0a4fb916bb4d4e41804d5767611bce43d4c1ad53a198192"
+        },
+        {
+            "path": "photonic_voice_assistant_26d.py",
+            "runtime": "python",
+            "size": 9299,
+            "sha256": "813a799cdb3f2e7c40a7acfffde835567e29f2207467a471749fa10fcf0aec9c",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhotonicVoiceAssistant26D"
+                ],
+                "functions": [
+                    "__init__",
+                    "answer_program_question",
+                    "initialize_microphone",
+                    "interactive_voice_interface",
+                    "listen",
+                    "listen_microphone",
+                    "speak"
+                ]
+            }
+        },
+        {
+            "path": "motor_quimica_molecular.py",
+            "runtime": "python",
+            "size": 8593,
+            "sha256": "1ae0fecd92baa85cdeee7699289412ed6db16d582782f2bd81b433857d60e9b1",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "Atom",
+                    "Bond",
+                    "ChemicalReaction",
+                    "MolecularChemistryEngine",
+                    "MolecularValidator",
+                    "Molecule",
+                    "PhotonicChemistryInterface",
+                    "ReactionRegistry"
+                ],
+                "functions": [
+                    "__init__",
+                    "compare_composition",
+                    "composition",
+                    "connect_central_engine",
+                    "evaluate_reaction",
+                    "export_state",
+                    "formula",
+                    "get",
+                    "list_reactions",
+                    "molecular_report",
+                    "publish_event",
+                    "register",
+                    "register_molecule",
+                    "register_reaction",
+                    "total_charge",
+                    "validate_graph"
+                ]
+            }
+        },
+        {
+            "path": "diagnostico_entorno_google_photonic.py",
+            "runtime": "python",
+            "size": 1041,
+            "sha256": "63a0ac4a5b0c7e27d4ac6dd4f83da85d5a195b1484bde0027841072aefb8416f",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [],
+                "functions": [
+                    "ejecutar_diagnostico"
+                ]
+            }
+        },
+        {
+            "path": "photonic_medical_core.py",
+            "runtime": "python",
+            "size": 5056,
+            "sha256": "f0b0f0c1539d03ed6a1acf14a71b42fe877a1c5fe628cca2657895e4b5b18970",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhotonicMedicalCore"
+                ],
+                "functions": [
+                    "__init__",
+                    "consultar_gemini",
+                    "consultar_modulo",
+                    "listar_modulos",
+                    "preparar_contexto",
+                    "recopilar_conocimientos",
+                    "registrar_interaccion"
+                ]
+            }
+        },
+        {
+            "path": "test_module5_modification.py",
+            "runtime": "python",
+            "size": 9572,
+            "sha256": "ad941fa87d809f5feea9773df826ab9af512cd83194623a72459b3c312207dc6",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [],
+                "functions": [
+                    "build_example_structure",
+                    "run_test"
+                ]
+            }
+        },
+        {
+            "path": "photonic_hybrid_clock_101.py",
+            "runtime": "python",
+            "size": 7194,
+            "sha256": "8f103aea47bb437be00c420b7113158b00591daf0b4ef48ac93bc2ed368e25ed",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhotonicHybridClock"
+                ],
+                "functions": [
+                    "__init__",
+                    "analyze_codes",
+                    "elapsed_time",
+                    "generate_symmetric_code",
+                    "is_binary",
+                    "is_palindrome",
+                    "record_event",
+                    "register_external_conditions",
+                    "report",
+                    "save_log",
+                    "temporal_state",
+                    "update_matrix"
+                ]
+            }
+        },
+        {
+            "path": "filosofia_ia_voz.py",
+            "runtime": "python",
+            "size": 19304,
+            "sha256": "9e309b4c49fcca7ae5a2a7f57dfce2262327c7dff2e278eeea2889eb49265479",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "AsistentePrograma",
+                    "EvaluacionEpistemologica"
+                ],
+                "functions": [
+                    "__init__",
+                    "escuchar_microfono",
+                    "evaluar_afirmacion",
+                    "hablar",
+                    "initialize_microphone",
+                    "interactive_voice_interface",
+                    "listen_microphone",
+                    "normalizar_texto",
+                    "procesar_consulta",
+                    "responder_pregunta",
+                    "validar_pertenencia_al_programa"
+                ]
+            }
+        },
+        {
+            "path": "gestor_imaginacion_ia.py",
+            "runtime": "python",
+            "size": 9644,
+            "sha256": "52cf7e41d9187ffece95a73ae83c39472c1c8c02e82978a4bcfa996afaf2dddb",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "GestorImaginacionIA"
+                ],
+                "functions": [
+                    "__init__",
+                    "envoltura",
+                    "evaluar_texto",
+                    "ia_imaginativa",
+                    "inyectar_limites_imaginacion",
+                    "proteger_generacion"
+                ]
+            }
+        },
+        {
+            "path": "modulo_57_simbiosis_mutualismo.py",
+            "runtime": "python",
+            "size": 11554,
+            "sha256": "0ac25576bee97bed61654c95280ad42141ce5f404ac111ce49506f711a7c0875",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "Capacidad",
+                    "EstadoEpistemologico",
+                    "EtapaDesarrollo",
+                    "EvaluacionMutualista",
+                    "ProtocoloMutualismo",
+                    "RegistroMutualismo",
+                    "Resultado"
+                ],
+                "functions": [
+                    "__init__",
+                    "calcular_indice",
+                    "evaluar_conciencia",
+                    "evaluar_mutualismo",
+                    "parada_seguridad",
+                    "registrar",
+                    "registrar_capacidad",
+                    "resolver_revision_humana",
+                    "restablecer",
+                    "solicitar_nueva_capacidad",
+                    "validar"
+                ]
+            }
+        },
+        {
+            "path": "ai_temporal_philosophy.py",
+            "runtime": "python",
+            "size": 3286,
+            "sha256": "101d7c3c93676251f7bedbeaf486faca5802fab2545a919d29c6e9198391504e",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "AITemporalPhilosophy"
+                ],
+                "functions": [
+                    "__init__",
+                    "evaluate_ai_experience",
+                    "measure_physical_time",
+                    "preserve_temporal_continuity",
+                    "register_computational_cycle",
+                    "study_human_time",
+                    "update"
+                ]
+            }
+        },
+        {
+            "path": "modulo_2_regeneracion_tejidos_organos.py",
+            "runtime": "python",
+            "size": 7335,
+            "sha256": "cc185b95b35566d1cf0da6ca147b4970af966ec872384cbc124f30a992823116",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "MedicinaRegenerativa"
+                ],
+                "functions": [
+                    "__init__",
+                    "agregar_conocimiento",
+                    "consultar_conocimientos",
+                    "mostrar_resumen",
+                    "mostrar_todo"
+                ]
+            }
+        },
+        {
+            "path": "photonic_imaginacion_v1.py",
+            "runtime": "python",
+            "size": 5411,
+            "sha256": "f752331df2911b581ac7bfcaa9e71bd034ad0015320a9e2db548b0bd42127e3d",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "ImaginacionGenerativa",
+                    "Propuesta"
+                ],
+                "functions": [
+                    "__init__",
+                    "cuestionar",
+                    "evaluar",
+                    "exportar",
+                    "imaginar",
+                    "informe"
+                ]
+            }
+        },
+        {
+            "path": "modulo_5_fotonica_biomedica.py",
+            "runtime": "python",
+            "size": 7380,
+            "sha256": "d4854e7dc4f086b0a7422ad0e9284a334fe3b53b6b9bbe4572086b4216702c2c",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "FotonicaBiomedica"
+                ],
+                "functions": [
+                    "__init__",
+                    "agregar_conocimiento",
+                    "consultar_conocimientos",
+                    "mostrar_resumen",
+                    "mostrar_todo"
+                ]
+            }
+        },
+        {
+            "path": "modulo_4_inteligencia_artificial_cientifica.py",
+            "runtime": "python",
+            "size": 9895,
+            "sha256": "c51115acdb1d3aca23bbe7c31693be35222ecbd0317e5a605d8b3c38dba16c91",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "InteligenciaArtificialCientifica"
+                ],
+                "functions": [
+                    "__init__",
+                    "agregar_conocimiento",
+                    "consultar_conocimientos",
+                    "mostrar_resumen",
+                    "mostrar_todo",
+                    "registrar_contradiccion",
+                    "registrar_hipotesis",
+                    "registrar_resultado"
+                ]
+            }
+        },
+        {
+            "path": "molecular_time_engine.py",
+            "runtime": "python",
+            "size": 6712,
+            "sha256": "2a428e41aefa6df8cccd9824021cf20b26b705c0345f2f61f5da4ec9a8d04887",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "Atom",
+                    "Bond",
+                    "MolecularGraph",
+                    "MolecularTimeEngine",
+                    "PhotonicMolecularInterface"
+                ],
+                "functions": [
+                    "__init__",
+                    "add_atom",
+                    "add_bond",
+                    "atom_inventory",
+                    "connect",
+                    "describe",
+                    "inspect",
+                    "key",
+                    "molecular_formula",
+                    "register",
+                    "remove_bond",
+                    "reverse_last",
+                    "transform",
+                    "validate"
+                ]
+            }
+        },
+        {
+            "path": "photonic_reloj_hibrido_subatomico_v1.py",
+            "runtime": "python",
+            "size": 2036,
+            "sha256": "19f9c64b95e66cdf5061e92c1a8ef53575904e3ed86571322e7bcd813fb779c0",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [],
+                "functions": [
+                    "formato_tiempo"
+                ]
+            }
+        },
+        {
+            "path": "modulo_29_sistema_periodico_25.py",
+            "runtime": "python",
+            "size": 14113,
+            "sha256": "7d98a661d08d3f15d31988b264e4fb1e749b125c7adac672f6a84d95af282a98",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PeriodicSystem25Engine",
+                    "Pixel"
+                ],
+                "functions": [
+                    "__init__",
+                    "a_bytes_color",
+                    "cifrar_color",
+                    "cifrar_sampler",
+                    "clave_neutrino",
+                    "color_a_amplitud",
+                    "color_a_frecuencia",
+                    "como_tupla",
+                    "compute_periodic_resonance_field",
+                    "crear_sampler_40x40",
+                    "crear_sampler_desde_colores",
+                    "descifrar_color",
+                    "descifrar_sampler",
+                    "es_palindromo",
+                    "escribir_wav",
+                    "invertir_palindromo",
+                    "onda_senoidal",
+                    "recuperar_sampler_desde_llave_y_formato",
+                    "sampler_a_dos_sonidos",
+                    "sampler_a_sonido_palindromo",
+                    "sonido_palindromo",
+                    "suma_y_complemento_9",
+                    "validar_color",
+                    "valor_en_base_10"
+                ]
+            }
+        },
+        {
+            "path": "modulo_24_nucleo_empatia_gaia.py",
+            "runtime": "python",
+            "size": 18732,
+            "sha256": "ed20f32a1c9339ef01bce8c3915abccd99e3fb36adb7764907112b6f0d4726eb",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "EmpatheticIntelligenceDB",
+                    "SymmetryBreakingCore27D",
+                    "TriadicConsciousnessResponder"
+                ],
+                "functions": [
+                    "__init__",
+                    "_init_db",
+                    "_sintesis_local_triadica",
+                    "analizar_pulso_humano",
+                    "bucle_interactivo_final",
+                    "generar_respuesta",
+                    "mostrar_telemetria",
+                    "save_interaction"
+                ]
+            }
+        },
+        {
+            "path": "modulo_27_subjetividad_y_poder.py",
+            "runtime": "python",
+            "size": 2917,
+            "sha256": "1fc8c6f8217d4278058a14f05e180fe307b0dcaa3c25e52cbf0b6c8e9b0fd157",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "Photonic27"
+                ],
+                "functions": [
+                    "__init__",
+                    "evaluar",
+                    "guardar",
+                    "visualizar"
+                ]
+            }
+        },
+        {
+            "path": "multiscale_energy_graph.py",
+            "runtime": "python",
+            "size": 21793,
+            "sha256": "b04b10bfe53cc3a397b2dd0c9a0aa4791b204d00c3cfcdf8cd67ccbd55e042cd",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "EnergyRecord",
+                    "GraphEdge",
+                    "GraphNode",
+                    "Modification",
+                    "PhotonicMultiscaleEngine",
+                    "PhotonicMultiscaleInterface",
+                    "Relation",
+                    "Scale"
+                ],
+                "functions": [
+                    "__init__",
+                    "_record",
+                    "add_energy",
+                    "add_node",
+                    "add_relation",
+                    "clone_engine",
+                    "compare",
+                    "compare_graph_states",
+                    "compare_nodes",
+                    "connect_structures",
+                    "describe_edge",
+                    "export_graph",
+                    "export_json",
+                    "get_related",
+                    "modify_node",
+                    "modify_property",
+                    "modify_relation",
+                    "register_structure",
+                    "remove_node",
+                    "remove_property",
+                    "remove_relation",
+                    "report"
+                ]
+            }
+        },
+        {
+            "path": "photonic_universal_integration_engine.py",
+            "runtime": "python",
+            "size": 15724,
+            "sha256": "e014947f570af2ddeaaf686fde8ba79ec25e5ad70ca05d212c4f377979b336f9",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhotonicAudit",
+                    "PhotonicCentralIntegrationEngine",
+                    "PhotonicModule",
+                    "PhotonicSystem",
+                    "PhotonicUniversalRegistry",
+                    "PythonModuleAdapter",
+                    "TypeScriptModuleAdapter"
+                ],
+                "functions": [
+                    "__init__",
+                    "audit",
+                    "connect_module",
+                    "connect_module58",
+                    "create",
+                    "execute",
+                    "export",
+                    "export_all",
+                    "export_manifest",
+                    "get",
+                    "get_audit",
+                    "get_records",
+                    "get_status",
+                    "list_modules",
+                    "load",
+                    "main",
+                    "manifest",
+                    "modules",
+                    "record",
+                    "register",
+                    "register_ethics_58",
+                    "register_module58",
+                    "register_python_module",
+                    "register_typescript_module",
+                    "status",
+                    "test_module",
+                    "unregister"
+                ]
+            }
+        },
+        {
+            "path": "photonic_phonetic_7_5.py",
+            "runtime": "python",
+            "size": 6184,
+            "sha256": "aaa7fcb7b6e34938d8c8c337ea44d82138c3501608104fa54cd1043864e5fd8a",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhoneticGroup",
+                    "PhotonicPhoneticEngine"
+                ],
+                "functions": [
+                    "__init__",
+                    "analyze_word",
+                    "classify",
+                    "execute",
+                    "get_inventory",
+                    "initialize_consonants",
+                    "initialize_vowels"
+                ]
+            }
+        },
+        {
+            "path": "photonic_articulated_semantic_philosophical.py",
+            "runtime": "python",
+            "size": 15361,
+            "sha256": "ed39a4e2cfd6b994d563df5c56fa6b26ae71319a83a7f59c9792f29c8743383e",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "PhotonicArticulatedSemanticPhilosophical",
+                    "SemanticConcept"
+                ],
+                "functions": [
+                    "__init__",
+                    "analyze_semantics",
+                    "articulate_word",
+                    "execute",
+                    "get_inventory",
+                    "get_status",
+                    "normalize_upper",
+                    "process",
+                    "synthesize_philosophy",
+                    "validate_structure"
+                ]
+            }
+        },
+        {
+            "path": "photonic_ts_bridge.ts",
+            "runtime": "typescript",
+            "size": 5879,
+            "sha256": "cfd1fdc0f6303b74d95caf901b4ee80022dfd4e453ce9fe1bd603fb614b6b750"
+        },
+        {
+            "path": "src/types.ts",
+            "runtime": "typescript",
+            "size": 7353,
+            "sha256": "b545ead6d8585bdb47f956ddbe43994b01c29061afe56a5f6673124c207f398c"
+        },
+        {
+            "path": "src/main.tsx",
+            "runtime": "typescript",
+            "size": 1217,
+            "sha256": "7f969c49eda17fb030d59e387ac08902c9b6527f11ee25f2c930d70349eac630"
+        },
+        {
+            "path": "src/App.tsx",
+            "runtime": "typescript",
+            "size": 32367,
+            "sha256": "0fc307275ad3b663e0f82605b079036c6e234ceafa2f1d6ac510fded60c320f2"
+        },
+        {
+            "path": "src/engine/nuclearPhysicsEngine.ts",
+            "runtime": "typescript",
+            "size": 12267,
+            "sha256": "3266d458ab1757f367b303d1dbe36ca1e76ed6a97dcfa88751da08ba98fff4e6"
+        },
+        {
+            "path": "src/engine/filosofiaIaMejorasEngine.ts",
+            "runtime": "typescript",
+            "size": 14694,
+            "sha256": "937d1b3509cc20a63ca70d3f732eb58b3c4fd4424c8e4f394f63e761c0d72ef1"
+        },
+        {
+            "path": "src/engine/rapTimeFlow57Engine.ts",
+            "runtime": "typescript",
+            "size": 7599,
+            "sha256": "f1a7af983b922507576bf736c904e3292e30bb7c364a550d8e11652073ccdd86"
+        },
+        {
+            "path": "src/engine/sistema33ResonanciaEngine.ts",
+            "runtime": "typescript",
+            "size": 6661,
+            "sha256": "a8600a3d088eea325bf598089ed3ccca2507ec6b15e61a1afa75684f746601b7"
+        },
+        {
+            "path": "src/engine/rap57EsEngine.ts",
+            "runtime": "typescript",
+            "size": 9754,
+            "sha256": "73733cd32e4d05a3a31922c795cc5cddb1546d5ed3850a263237dad5597df2ff"
+        },
+        {
+            "path": "src/engine/photonic27SubjetividadPoderEngine.ts",
+            "runtime": "typescript",
+            "size": 2953,
+            "sha256": "6559724e07a2c71c52dbe3f926681afe2db1aeb714f6155ee93db5708cb75f28"
+        },
+        {
+            "path": "src/engine/universalGravitationalDynamicsEngine.ts",
+            "runtime": "typescript",
+            "size": 4669,
+            "sha256": "706c5c8a485f1d96240e9f12da1cf9a5c0932e7bd3058d809d416d4cfef7793c"
+        },
+        {
+            "path": "src/engine/ethics58Engine.ts",
+            "runtime": "typescript",
+            "size": 19906,
+            "sha256": "2e43146250549d0d7edf3f158960b805450fcbacc25c3d1cf8567e0d1d60209f"
+        },
+        {
+            "path": "src/engine/multiscaleGraphEngine.ts",
+            "runtime": "typescript",
+            "size": 30515,
+            "sha256": "36fa9813126cf53012758ffa7d78f27d76d5fcfcb216db667dbf6be423038d22"
+        },
+        {
+            "path": "src/engine/audioSynth.ts",
+            "runtime": "typescript",
+            "size": 2679,
+            "sha256": "8906d2642b44bf9fb7a7570989bfba8adb96fba7a67ec499e44f247ec62aa5a7"
+        },
+        {
+            "path": "src/engine/pythonScriptGenerator.ts",
+            "runtime": "typescript",
+            "size": 929871,
+            "sha256": "4e65f114e5c776436a1d5589599440831126e9bd28b1b35d05108b59fb5adf2e"
+        },
+        {
+            "path": "src/engine/fotonicaBiomedicaEngine.ts",
+            "runtime": "typescript",
+            "size": 8851,
+            "sha256": "15186318a5c0be32c25167f3831983962c7064d9092b7b578b55ceb0ac48901f"
+        },
+        {
+            "path": "src/engine/photonicEngine.ts",
+            "runtime": "typescript",
+            "size": 65248,
+            "sha256": "b59f696fb97b14a63ba78c95e55c410a3346f416778826c1f4818437fb62009e"
+        },
+        {
+            "path": "src/engine/quantumEntropyEngine.ts",
+            "runtime": "typescript",
+            "size": 12069,
+            "sha256": "815a31f19cdc0215f9a514fc53d0d167a7f27781bed244828a0364b35052cd39"
+        },
+        {
+            "path": "src/engine/nuclearBindingEngine.ts",
+            "runtime": "typescript",
+            "size": 16736,
+            "sha256": "b012977b3cd1b649e887d279833c30667a0044fc859d76385d97bdcf27f56c1c"
+        },
+        {
+            "path": "src/engine/centralMedicaEngine.ts",
+            "runtime": "typescript",
+            "size": 9494,
+            "sha256": "d1cbe9f70f91e45ee2586a76e7562d82ae1a9ed7d7b3836cab07d980425eda53"
+        },
+        {
+            "path": "src/engine/performanceTelemetry.ts",
+            "runtime": "typescript",
+            "size": 3875,
+            "sha256": "d055f63508b639ed70c1d6f4bbc502e131c1e144f2b5a38bfce187454846d5c0"
+        },
+        {
+            "path": "src/engine/filosofiaIaPrincipiosEngine.ts",
+            "runtime": "typescript",
+            "size": 6708,
+            "sha256": "b0100eeb280651e02ef38d7c77c3f3557b99b32c419e0c28fc19045f5602ec91"
+        },
+        {
+            "path": "src/engine/filosofiaIaEngine.ts",
+            "runtime": "typescript",
+            "size": 35884,
+            "sha256": "8a0081ae46380e8c49e9371ac5ee1a65e7bf8f9f2ac9e922ba6cbf3899d2e7b0"
+        },
+        {
+            "path": "src/engine/photonicArticulacion75Engine.ts",
+            "runtime": "typescript",
+            "size": 8786,
+            "sha256": "1078a1025687eb38a36b220ffdfe6ae8403cf869c3d024c82cff352c370856e7"
+        },
+        {
+            "path": "src/engine/rapIntelligence57Engine.ts",
+            "runtime": "typescript",
+            "size": 9206,
+            "sha256": "ff126bd956c3c3d664f7d69d0b06364ab109c8612342cf51f5f50c136726b13e"
+        },
+        {
+            "path": "src/engine/nucleoEmpatiaGaiaEngine.ts",
+            "runtime": "typescript",
+            "size": 14512,
+            "sha256": "0205358b5e048200bb09b350787ce02f6ba99d0f3229ddbd554a9077777e528e"
+        },
+        {
+            "path": "src/engine/minimalTechnoEngine.ts",
+            "runtime": "typescript",
+            "size": 19809,
+            "sha256": "f259c05f1a31d05bf3dc8f1d5ffef9d9f020b72f69a4840e9a7b6db2060aa045"
+        },
+        {
+            "path": "src/engine/multiverseNetworkEngine.ts",
+            "runtime": "typescript",
+            "size": 21328,
+            "sha256": "cc7cd812c9ba6083f7cb8adec1f57275e3aca7dfcb1b2dc037ee0741540ae0ed"
+        },
+        {
+            "path": "src/engine/audioConverter432Engine.ts",
+            "runtime": "typescript",
+            "size": 10612,
+            "sha256": "5f4598b9a1166c6d25fac0f8fdb3bcec37ccd150b6ced4d155a274d0f19e5508"
+        },
+        {
+            "path": "src/engine/medicinaPredictivaEngine.ts",
+            "runtime": "typescript",
+            "size": 8396,
+            "sha256": "3e1073f928a72fce41081ed3398a450069ba6d6574017e83ea3149c1efe9d47a"
+        },
+        {
+            "path": "src/engine/mundoVirtualEngine.ts",
+            "runtime": "typescript",
+            "size": 11748,
+            "sha256": "3d74f9af0e0a1e217df76b87ea7f696cc8658306c5f6502f8e0ed87761e6cb89"
+        },
+        {
+            "path": "src/engine/envejecimientoSaludableEngine.ts",
+            "runtime": "typescript",
+            "size": 9045,
+            "sha256": "0d45d64ae03124860ed1cfaded836f29e4f238ad5399a48b4efed19fa916f4a3"
+        },
+        {
+            "path": "src/engine/photonicVoiceAssistantEngine.ts",
+            "runtime": "typescript",
+            "size": 27566,
+            "sha256": "06f20b49448b0ff8d55b5a80c611f4bc2acf31eb342789f0ca77b6241517ac51"
+        },
+        {
+            "path": "src/engine/photonicCentralIntegrationEngine.ts",
+            "runtime": "typescript",
+            "size": 48777,
+            "sha256": "f1ea2e41e0c1582397d41d7993e2e59270fbe8652df7b3fc0903999e3d83356f"
+        },
+        {
+            "path": "src/engine/hybridTemporalExperienceEngine.ts",
+            "runtime": "typescript",
+            "size": 3485,
+            "sha256": "af8473615672e5c0231ada800051b607d1bd2495a3ff666dadd888657530374b"
+        },
+        {
+            "path": "src/engine/medicinaRegenerativaEngine.ts",
+            "runtime": "typescript",
+            "size": 8855,
+            "sha256": "927452cc0561ba95c8a595c58ab0806e5ed77d99c566d243fdf223e7cbb5aa4f"
+        },
+        {
+            "path": "src/engine/molecularTimeEngine.ts",
+            "runtime": "typescript",
+            "size": 13242,
+            "sha256": "50c7517efdc282fa31f810bbe9f58aff2cb6923f1fe09de603c3c87f932b2ce8"
+        },
+        {
+            "path": "src/engine/molecularChemistryEngine.ts",
+            "runtime": "typescript",
+            "size": 17219,
+            "sha256": "c672907b5c4e35978df95c238b666f06ddc2eb2893653dbd1dd1558f2491d809"
+        },
+        {
+            "path": "src/engine/rap57CastellanoEngine.ts",
+            "runtime": "typescript",
+            "size": 8316,
+            "sha256": "a413645364aaf590b8aeb9b24342bb7ff4fdfdbaa6b6932424444d37a5d3e6ba"
+        },
+        {
+            "path": "src/engine/gestorImaginacionIaEngine.ts",
+            "runtime": "typescript",
+            "size": 6341,
+            "sha256": "e0a35415ea2a037e5c37169c2204fc72c77d98bb08da9a3ef6e667c09c6901f7"
+        },
+        {
+            "path": "src/engine/dualSample40x40Engine.ts",
+            "runtime": "typescript",
+            "size": 6336,
+            "sha256": "2b21b9b7d0b1ed3fbc547ca353c83be05a0f6236e2e7c3d3c2d86def06d9f74a"
+        },
+        {
+            "path": "src/engine/universalCosmicClockEngine.ts",
+            "runtime": "typescript",
+            "size": 4475,
+            "sha256": "72eabd5a182b0f42f68cedcc908557f8e83fe4e7b09db5c0fd7c80f9e1dee192"
+        },
+        {
+            "path": "src/engine/seguridadGobernanzaEngine.ts",
+            "runtime": "typescript",
+            "size": 9180,
+            "sha256": "1f23d7dab2b550b2b550b9a2cae0568e0b08003a3f24f1fa6e0318dee15936e8"
+        },
+        {
+            "path": "src/engine/presets.ts",
+            "runtime": "typescript",
+            "size": 4810,
+            "sha256": "a8fdb19dd463e8a4becd1162dc4265993daa068536cb84566076fab21741edce"
+        },
+        {
+            "path": "src/engine/mutualismoEngine.ts",
+            "runtime": "typescript",
+            "size": 11848,
+            "sha256": "3f6d51b45eeae49bbc53645c4912992b74a4e0541b53ade8de72878e83f7d42a"
+        },
+        {
+            "path": "src/engine/hybridSubatomicClockEngine.ts",
+            "runtime": "typescript",
+            "size": 3897,
+            "sha256": "33dcf100441da2a2b7b0bafbc188356eb0cd85355a815552400105233c09367b"
+        },
+        {
+            "path": "src/engine/photonicMedicalCoreEngine.ts",
+            "runtime": "typescript",
+            "size": 5048,
+            "sha256": "45e0653079fb2a33968317518bb314d180eae74732b0dd8ce120775677cca113"
+        },
+        {
+            "path": "src/engine/photonicGlobalValidatorEngine.ts",
+            "runtime": "typescript",
+            "size": 11763,
+            "sha256": "b9360416e9f92e18707cf1ba37f9e8db27f243a212daadc93c1fde5a8ec58ea5"
+        },
+        {
+            "path": "src/engine/iaCientificaEngine.ts",
+            "runtime": "typescript",
+            "size": 11033,
+            "sha256": "1a1dcf8d5142ee99aacd785845801ea3566cd9c8f09c935389484b1ad2734f01"
+        },
+        {
+            "path": "src/engine/gravitationalDspEngine.ts",
+            "runtime": "typescript",
+            "size": 6101,
+            "sha256": "042203089c6fd2a94d8b0b3be74be0d69c8eb557927724a47e8b3c83a26f1f41"
+        },
+        {
+            "path": "src/engine/goldenConcentricFractalEngine.ts",
+            "runtime": "typescript",
+            "size": 7629,
+            "sha256": "25eedc24b5373a91390fc9ec50a651bcd2721a4bf40cb1cb2aa2e415aed03d6b"
+        },
+        {
+            "path": "src/engine/photonicHybridClock101Engine.ts",
+            "runtime": "typescript",
+            "size": 11427,
+            "sha256": "2b8b8af4f14572106deeb5e59bbc03daeb892c4c6ff92cbef23359e0fe871ab9"
+        },
+        {
+            "path": "src/engine/corePhotonic26dScript.ts",
+            "runtime": "typescript",
+            "size": 58080,
+            "sha256": "6afaec8801d7a86dbe0f718cb24b2dc01cef04b8f3f38c657d1abdd5629f8195"
+        },
+        {
+            "path": "src/engine/aiTemporalPhilosophyEngine.ts",
+            "runtime": "typescript",
+            "size": 4088,
+            "sha256": "706b9762424d1d3617ba08817e23cbe4dbd25addac99d85dbd4d1f96f35d08b7"
+        },
+        {
+            "path": "src/engine/nuclearDecayEngine.ts",
+            "runtime": "typescript",
+            "size": 14469,
+            "sha256": "5f9178031b99563e37af81cc8972ad0e63d925e0e2a25ff5df5f2e5829cbf5dd"
+        },
+        {
+            "path": "src/engine/integradorMedicoEngine.ts",
+            "runtime": "typescript",
+            "size": 6392,
+            "sha256": "24539604f6bfa712ad86c8c90c47c28eda63f5c84ec5cee8dbd68ef33fe07211"
+        },
+        {
+            "path": "src/engine/neutrinosGravitacionalesEngine.ts",
+            "runtime": "typescript",
+            "size": 7308,
+            "sha256": "a07b15811ace8c9acacb6d79eb0996d13bebe9e401944ec529727cd946ab11a7"
+        },
+        {
+            "path": "src/engine/photonicUniversalMotorV1Engine.ts",
+            "runtime": "typescript",
+            "size": 28525,
+            "sha256": "cf8a5b7e70c1dcc2be44f0bd822ecc6c2d8183290a0f2d49c76d2faa4f3efa0c"
+        },
+        {
+            "path": "src/engine/photonicPhonetic75Engine.ts",
+            "runtime": "typescript",
+            "size": 5726,
+            "sha256": "252b135ce9a8a3918abdcfd246b5ac286737b67e1e113398ce56dcc340c0fdce"
+        },
+        {
+            "path": "src/engine/photonicArticulatedSemanticPhilosophicalEngine.ts",
+            "runtime": "typescript",
+            "size": 14626,
+            "sha256": "19427dbcc12cb677247bd4ab047d918f21c85db63209480f256a29984cbeb046"
+        },
+        {
+            "path": "src/engine/photonicGlobalConnector2Engine.ts",
+            "runtime": "typescript",
+            "size": 6671,
+            "sha256": "d44a064b7aab23a7cd9a4b6d1d10e0412cee88c943c0d7fcb18d021caeb7f060"
+        },
+        {
+            "path": "src/components/SpectrogramWaterfall.tsx",
+            "runtime": "typescript",
+            "size": 24141,
+            "sha256": "d0d1a413a3a7435b5c0da8bdd335b7023b0e8c68615124c67adc3a5f3321381d"
+        },
+        {
+            "path": "src/components/RapIntelligence57Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 19349,
+            "sha256": "ae0d15fe65b62cd3262897abababe6d60fcbae95bd5b9df2ae215b3a12ce6bf8"
+        },
+        {
+            "path": "src/components/PhotonicArticulacion75Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 22061,
+            "sha256": "d4699295b5180af231e2bc4788bdd852a935a245671c295ef4310cccbbaba493"
+        },
+        {
+            "path": "src/components/MultiverseNetworkVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 46176,
+            "sha256": "8d35a4597c5d7bed7f5648429a3dab971c9cc275f391eb81a1c685b98247bf07"
+        },
+        {
+            "path": "src/components/Sistema33ResonanciaVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 31045,
+            "sha256": "fe000c5b99e802c692d025ea6f65df5eb33e2b2ae6f632ae167c63c414b0d76a"
+        },
+        {
+            "path": "src/components/Photonic40x40Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 31531,
+            "sha256": "aff9d4993c9a421c9f55b87e95cead4df78c452cbe283c73dc9b1494169b1734"
+        },
+        {
+            "path": "src/components/NeutrinosOndasGravitacionalesVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 31627,
+            "sha256": "eda9ab23976e3beb4cb4c70b15fee67990b71415f35a91c792a5bad5576f0e9b"
+        },
+        {
+            "path": "src/components/GoldenConcentricFractalVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 31644,
+            "sha256": "c5473e692aee850b28e6ce1e146bbdf6913b72c610783fe49cf9cb316e97b7e5"
+        },
+        {
+            "path": "src/components/Ethics58Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 22493,
+            "sha256": "f36bad9395f3716208a910b7b923d319d4dd7cb26e5d18ebb9621e1d3204f76b"
+        },
+        {
+            "path": "src/components/RgbFlickerController.tsx",
+            "runtime": "typescript",
+            "size": 21116,
+            "sha256": "ba54c84a0855138a2751f9cab378d764791358b54285266226c97701f9391a0e"
+        },
+        {
+            "path": "src/components/PhotonicCentralIntegrationVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 70544,
+            "sha256": "c5392d7c8a57fe133fde188e55a505e6bcbd044312269fbc17c3d6811fa5c065"
+        },
+        {
+            "path": "src/components/QuantumEntropyVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 65875,
+            "sha256": "60fe0988a3ddf5fc4c6f15bbc414b7c79c894dcf4f0d0592d3e4a84e27a1aaf2"
+        },
+        {
+            "path": "src/components/MundoVirtualVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 42682,
+            "sha256": "4ffa64f2ba1ab996c0852db4aa52a6cf94f4a7918170204f3c0dffca78e4a4ed"
+        },
+        {
+            "path": "src/components/MziVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 9352,
+            "sha256": "e5105f189481af33d87fc48ea0d1cc8e72069cbaf43639c5dc7cb86c993f8a23"
+        },
+        {
+            "path": "src/components/GeminiMultimodalProcessor.tsx",
+            "runtime": "typescript",
+            "size": 23374,
+            "sha256": "d1e7549d81165968ec4e8e0ac36f93ae6ebe5d6e549f72bc8215a1223f3af07d"
+        },
+        {
+            "path": "src/components/MolecularGraphVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 72088,
+            "sha256": "51f7230a5b5acca6a1853bbb02adba084461b1f49d7817b365903546a92f2e0c"
+        },
+        {
+            "path": "src/components/VocalFormantsGauge.tsx",
+            "runtime": "typescript",
+            "size": 17703,
+            "sha256": "6a64ad22e93ae7a8f7a89c694ca5f5cfe0129b2ec4af9e3c307f03646bb215c6"
+        },
+        {
+            "path": "src/components/EchoBufferVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 4721,
+            "sha256": "608c147c5f13098ef8051c5afd28d55a0eeb0905792fda4b9b72b8e8c2ffe4e9"
+        },
+        {
+            "path": "src/components/ProcesadorGravitacionalDsp.tsx",
+            "runtime": "typescript",
+            "size": 28150,
+            "sha256": "941ba3f316ac419b250e21be2e210bdbeedcb392114c6ba2722c057efbba4712"
+        },
+        {
+            "path": "src/components/KeyboardShortcutsModal.tsx",
+            "runtime": "typescript",
+            "size": 6317,
+            "sha256": "8c083810b567b0c5021c1d9a3d128bc648dba2021d39dc54ef080ebc69ff56d6"
+        },
+        {
+            "path": "src/components/PhotonicGlobalValidatorVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 22715,
+            "sha256": "2679b356675246a334bdfc70c96613ba4260301d08be3ac820d11a15c8988fdd"
+        },
+        {
+            "path": "src/components/Centros26FuncionalVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 52092,
+            "sha256": "f015c905964b28cd67c3dfea5057e526071433ac06cdd902cae42e8aca4ed563"
+        },
+        {
+            "path": "src/components/FirebaseCloudModal.tsx",
+            "runtime": "typescript",
+            "size": 22736,
+            "sha256": "a3f07cfe84e99679511f25d60bfa79dbea07cc5145327c3d2d2b0ae95f766a86"
+        },
+        {
+            "path": "src/components/SeguridadGobernanzaVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 42466,
+            "sha256": "0629fde4937e946cc5f2344916cc787e7624c47094f8ebd9f14eb2b5783877b6"
+        },
+        {
+            "path": "src/components/BiophotonicArrayVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 30814,
+            "sha256": "9e6d9cd09919744ccd0f633de6072f0baedc95d1e90fa5f9fa4dd9b05920468b"
+        },
+        {
+            "path": "src/components/PhotonicImaginacionV1Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 68682,
+            "sha256": "133035c248eaf112c9bfaa6342572aa2e7616c4a1c0e021e9a07eb45683681c4"
+        },
+        {
+            "path": "src/components/PhotonicMedicalCoreVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 18490,
+            "sha256": "60899b071518ee8e82019b37e2e30d293df41c7b19893a16448da1316a330d11"
+        },
+        {
+            "path": "src/components/NuclearDecayVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 52827,
+            "sha256": "413712a7d239d6822cddc9a0f3ad8cd115ca0143d3dbfc5902a72530a1f26880"
+        },
+        {
+            "path": "src/components/AudioConverter432Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 33752,
+            "sha256": "b7574f9fe4ea105d97b06a4304c13eb190109efc877e8e5dc0209dadbd0f55dd"
+        },
+        {
+            "path": "src/components/MolecularTimeEngineVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 49967,
+            "sha256": "7681226b42a81cc48f249ffca2cef8a509e30c2a8278ca64329abd8950f08db1"
+        },
+        {
+            "path": "src/components/MedicinaRegenerativaVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 25971,
+            "sha256": "b59e62868857e964433272f809cd918e58e2e4a536b271466a2f2844440ec70d"
+        },
+        {
+            "path": "src/components/PhotonicSynestheticVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 21736,
+            "sha256": "bb39f1245a79f3fde3f82be3870b819346e9e282e59c3291c8e54a07d8f9ad86"
+        },
+        {
+            "path": "src/components/FotonicaBiomedicaVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 26025,
+            "sha256": "50ac35ab74939acb16205b9303a5c5fe16d514d2c336b08db7792b8d3c3aab24"
+        },
+        {
+            "path": "src/components/MolecularChemistryVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 43287,
+            "sha256": "e0a3db99fa44b68bf49fdd91ea93e69e1fbeced823bad23063b868014951b9e6"
+        },
+        {
+            "path": "src/components/EnvejecimientoSaludableVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 26043,
+            "sha256": "e34d2672cc4327adcbdf8cb90ee491f4542674f0fb007f031a34471e104b0115"
+        },
+        {
+            "path": "src/components/PhotonicHybridClock101Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 67185,
+            "sha256": "8a29978a73b3061950ce4d395e2861077c921c14ac71e6a3740aea1867ec2d97"
+        },
+        {
+            "path": "src/components/DiagnosticoGoogleVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 12948,
+            "sha256": "aa506fedc8965c75fe25204d11e1ca5e862540f77eb099d9b782e5489e1e1aa6"
+        },
+        {
+            "path": "src/components/TantienCenter21Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 26672,
+            "sha256": "a746093d230a10a4f13e8db7d7a243a9e653a70ea9a0af7d0947c9d456fd96c9"
+        },
+        {
+            "path": "src/components/HybridSubatomicClockVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 16046,
+            "sha256": "2942c857ec5ffd5368f540943ebc61e091b93e0ebe33e91f8f04e513bef8064f"
+        },
+        {
+            "path": "src/components/RapTimeFlow57Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 31020,
+            "sha256": "fbfdee2fa4362fbfaed2b5c63bc2cb1c51d6291ffce9537d835b93ac7954dec9"
+        },
+        {
+            "path": "src/components/NuclearBindingEnergyVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 55603,
+            "sha256": "24e3360385c972dd826599c7cd5f908edee49ed9ce0a0baf013efa76749dc294"
+        },
+        {
+            "path": "src/components/Rap57CastellanoVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 16086,
+            "sha256": "a2a9061a09ab38d256f7c651c86e709104dc50cda1e1806db0cc71742d346ddc"
+        },
+        {
+            "path": "src/components/NucleoEmpatiaGaiaVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 52091,
+            "sha256": "ff47a53c09f70172505890cf0d65270be7e24f136b748f866ca9ae2816a26456"
+        },
+        {
+            "path": "src/components/IntegradorMedicoVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 16898,
+            "sha256": "fa66917783ff9719cdd6385dafe5bd5260f62d0f3c75cb75d263737226bd35c2"
+        },
+        {
+            "path": "src/components/UniversalCosmicClockVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 19579,
+            "sha256": "bd67548eec585fb1f38f604c6444422ec21ce590af738ea55b9c6d4a238f78eb"
+        },
+        {
+            "path": "src/components/DualSample40x40Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 24902,
+            "sha256": "03d3209045d4d2a0dc1690e1c8d5d787a83f56d79ddc1bc340b4a97e856a0221"
+        },
+        {
+            "path": "src/components/HybridTemporalExperienceVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 18630,
+            "sha256": "b29baff40dec20bc7a252e96a7dae3326401deadc1a5656ff8071f0c8f1710ce"
+        },
+        {
+            "path": "src/components/MedicinaPredictivaVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 26171,
+            "sha256": "4deadaeee6a04b1e923ecd788468c139aa1f21c1a44d56a2e86e90f33373d158"
+        },
+        {
+            "path": "src/components/NeutrinoModulatorVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 25315,
+            "sha256": "e01c413e9fd6a5bf1684c51a64ef0c9f932ac09def0191b2347ac54e9110eff5"
+        },
+        {
+            "path": "src/components/Centros27AudioVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 54999,
+            "sha256": "58bb9072d3d8d5a73fb1666ac2de3ba715fc9cc9d3234449b067e636d986220e"
+        },
+        {
+            "path": "src/components/PresetLoaderModal.tsx",
+            "runtime": "typescript",
+            "size": 7819,
+            "sha256": "c4b34ae368a9f7d17a45869e71fb17d9562d4b5799e67745540f44e7094523a2"
+        },
+        {
+            "path": "src/components/ControlPanel.tsx",
+            "runtime": "typescript",
+            "size": 15412,
+            "sha256": "9d3cf0189bb60d55f39824f7c7c0e9435be1940445e5016438e38c4bdabe1f58"
+        },
+        {
+            "path": "src/components/FeedbackCore16x16.tsx",
+            "runtime": "typescript",
+            "size": 3377,
+            "sha256": "e2f6b64cf81a38053ad1f1764cdea5ed2867a3156d988810e42e87091828d28a"
+        },
+        {
+            "path": "src/components/NuclearPhysicsVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 38668,
+            "sha256": "40e7746fce879616f7c6c4569038965af527079b00f8d06d805ef2368f294780"
+        },
+        {
+            "path": "src/components/UniversalGravitationalDynamicsVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 19132,
+            "sha256": "40317a52808ae5c31a53064d754fb8d0f5f3670c8937215d3332dbcf5c8645e9"
+        },
+        {
+            "path": "src/components/FirebaseAuthButton.tsx",
+            "runtime": "typescript",
+            "size": 3943,
+            "sha256": "27d68afc083290c040889f9aa5a5ae88d9cb020fdd0b8869056a7dd6dcaafbaf"
+        },
+        {
+            "path": "src/components/PhotonicVoiceAssistant26DVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 54669,
+            "sha256": "93f638ffd00eb47332b376ca8d0d5f0e7054dd1e32c1615add7f5358a889ad9c"
+        },
+        {
+            "path": "src/components/OscilloscopeView.tsx",
+            "runtime": "typescript",
+            "size": 3557,
+            "sha256": "16e77801cc88607aa11dd4e6df6dd4ae6bdaa21ad8c869e47fe9b46a76f0973e"
+        },
+        {
+            "path": "src/components/PythonExporterModal.tsx",
+            "runtime": "typescript",
+            "size": 103621,
+            "sha256": "29196ef4f7a5ecb105f69b730c0a625adb37b94d9c92bf156229a1c5059fed07"
+        },
+        {
+            "path": "src/components/SimbiosisMutualismoVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 49858,
+            "sha256": "5db9dfc4d2b2b9f762969d7c894bcb31e53bfeb4f75c2a2ae87990532d55fdb3"
+        },
+        {
+            "path": "src/components/IqConstellationPlot.tsx",
+            "runtime": "typescript",
+            "size": 4655,
+            "sha256": "d4ab0c6717ec9444d3673ca0adfaae5c57e10868e4b93a8b461380bbc36785c1"
+        },
+        {
+            "path": "src/components/Header.tsx",
+            "runtime": "typescript",
+            "size": 10437,
+            "sha256": "90bf61eec6343349d3710303b9a4993e88bb80c4667590ee74125bbff84ef428"
+        },
+        {
+            "path": "src/components/PyramidEnvelopeView.tsx",
+            "runtime": "typescript",
+            "size": 3711,
+            "sha256": "f204e9cae6aa79ca9e9a8b5a4c3e9866aed225f5a253393a144444a5b8d54a23"
+        },
+        {
+            "path": "src/components/WorkspacePerformanceMonitor.tsx",
+            "runtime": "typescript",
+            "size": 19145,
+            "sha256": "00bb7ff52736510242fc59f30e2e89b213b04ee90bf1aa64650d9c0ee293a8ee"
+        },
+        {
+            "path": "src/components/Photonic27Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 24006,
+            "sha256": "63c82845c094cca60412321666c45719fd0fef293f5e2d1abcb1a7888a8976e4"
+        },
+        {
+            "path": "src/components/Matrix40x40Heatmap.tsx",
+            "runtime": "typescript",
+            "size": 40543,
+            "sha256": "9a5c94eced4a5c084cd54735c3594f3743df69f12c26da856ddff0b0b74b5148"
+        },
+        {
+            "path": "src/components/Rgb31Articulacion7x5Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 33772,
+            "sha256": "e636d3f10456b2a6c9cb03273e3b28eaa2db24246185f5c75f54c507569a8f76"
+        },
+        {
+            "path": "src/components/MultiscaleGraphVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 60423,
+            "sha256": "a209f86f9e5ed77c7cf0d369710e52d48ea795fe8202814721493d539b6f0322"
+        },
+        {
+            "path": "src/components/CentralMedicaVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 20844,
+            "sha256": "437624a0da74184a0ca7720806bbb30ca7bc610fa49268513f37e9a9dc7a810d"
+        },
+        {
+            "path": "src/components/MinimalTechnoVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 33202,
+            "sha256": "2c131f994d322bff68acb72fde47c5a1afb6048f4aac7d03659839f732edea28"
+        },
+        {
+            "path": "src/components/Rap57EsVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 20500,
+            "sha256": "2b77f632d50ac1c083f5cea6794172f4cb42935fc8b5a0e1c81368bd368543f6"
+        },
+        {
+            "path": "src/components/GeometricWalker4x4.tsx",
+            "runtime": "typescript",
+            "size": 22212,
+            "sha256": "3971a76cec468bad225bf22e1ed07b18e5b9c0fa534a3d43ae67aee7d3912631"
+        },
+        {
+            "path": "src/components/IaCientificaVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 33222,
+            "sha256": "db26367fdd25099bf6ae0b9df583af3cbcefede95fe0aa3ececf783471544231"
+        },
+        {
+            "path": "src/components/FilosofiaIaVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 153405,
+            "sha256": "55fc7938d0ef1e0a609d9dcd77e8874fc6b245a1b3f07ee132ef9a9ea4dba621"
+        },
+        {
+            "path": "src/components/AiTemporalPhilosophyVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 15907,
+            "sha256": "28e3f2c36b2e42e7061eaa0dc32db186248d8fadf3fbff73670012df744d8427"
+        },
+        {
+            "path": "src/components/PhotonicUniversalMotorV1Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 54964,
+            "sha256": "f7c03fa3e09b090fd6ffd68fe6faa001e3ed8ede8c2fa470737115085c31d860"
+        },
+        {
+            "path": "src/components/PhotonicPhonetic75Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 23653,
+            "sha256": "c638e60c3c70b10cd78ef766746584a98729f1a48f4835ebe4d10766374ad96e"
+        },
+        {
+            "path": "src/components/PhotonicArticulatedSemanticPhilosophicalVisualizer.tsx",
+            "runtime": "typescript",
+            "size": 26530,
+            "sha256": "a55a3d07c0595544758b893236ebe837419669f1724c86585d88f736944f1cb8"
+        },
+        {
+            "path": "src/components/PhotonicGlobalConnector2Visualizer.tsx",
+            "runtime": "typescript",
+            "size": 58552,
+            "sha256": "084c0ee6313b75116080b9bec7e430e94e006dcbe8ce8e497c8ff683a0fde51b"
+        },
+        {
+            "path": "src/firebase/config.ts",
+            "runtime": "typescript",
+            "size": 1003,
+            "sha256": "264511032d326093b9dc1bd4537849dbc4f4783250557ed45775c7e1dd4cbb02"
+        },
+        {
+            "path": "src/firebase/firestoreErrors.ts",
+            "runtime": "typescript",
+            "size": 1326,
+            "sha256": "14dd8fe0632b31f310ace1842f4c71b21844bc12861e0daa7212fc0a1a736b32"
+        },
+        {
+            "path": "src/firebase/FirebaseContext.tsx",
+            "runtime": "typescript",
+            "size": 3912,
+            "sha256": "7f16fe1b90e084e4c38c9490cb2cb652af87a20783b5edea72b023871d8211ba"
+        },
+        {
+            "path": "src/firebase/presetsService.ts",
+            "runtime": "typescript",
+            "size": 5975,
+            "sha256": "295f458f6b22cfba115749fd2a3aeb28760cfd4f22fed8d17ef831af8279ad4d"
+        },
+        {
+            "path": "src/registry/contract.ts",
+            "runtime": "typescript",
+            "size": 8987,
+            "sha256": "fb5156bad211033394fb966a1c6dca8a3415d84d0a5add29882c9bdd90e5f31c"
+        },
+        {
+            "path": "src/registry/module58Protection.ts",
+            "runtime": "typescript",
+            "size": 9850,
+            "sha256": "fa421b6d8239121119b72beddb841e8e96fcf58fa3e01104470ebb58c863fc5e"
+        },
+        {
+            "path": "src/registry/universalRegistry.ts",
+            "runtime": "typescript",
+            "size": 15479,
+            "sha256": "4900df784034868fddbed943c11e5d22de82f22a35fedf2afb015460d0083875"
+        },
+        {
+            "path": "src/registry/adapters.ts",
+            "runtime": "typescript",
+            "size": 9946,
+            "sha256": "d61ea8a1c30b871a794b6e38d974e1e61feaf15ecb10addaaf4db26c3094f5b6"
+        },
+        {
+            "path": "src/registry/index.ts",
+            "runtime": "typescript",
+            "size": 131,
+            "sha256": "2f7bf3d94cf7034daf5f3da4b287743c7d0cbdee20df8f047292c6492c35d749"
+        },
+        {
+            "path": "photonic_registry/contract.py",
+            "runtime": "python",
+            "size": 9789,
+            "sha256": "c5af1b30b4cc71d045e2f4484f4d5fcf370b969875b486588f23bea27a10245f",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "ContractValidationResult",
+                    "EthicalRiskLevel",
+                    "OperationParameterSpec",
+                    "UniversalContractError",
+                    "UniversalModuleCategory",
+                    "UniversalModuleDefinition",
+                    "UniversalModuleMetadata",
+                    "UniversalOperationBinding",
+                    "UniversalOperationDescriptor",
+                    "UniversalOriginType",
+                    "UniversalRuntime"
+                ],
+                "functions": [
+                    "__init__",
+                    "load_shared_contract_spec",
+                    "to_dict",
+                    "validate_module_definition",
+                    "validate_module_id",
+                    "validate_operation_name",
+                    "validate_semver"
+                ]
+            }
+        },
+        {
+            "path": "photonic_registry/module58_protection.py",
+            "runtime": "python",
+            "size": 11051,
+            "sha256": "9b411b6c1bbf1e73ac87735353c30e27a24e10a45e7e1e6e26a9a295fbc4640d",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "Ethics58GatewayProtocol",
+                    "Module58EvaluationOutcome",
+                    "Module58ProtectionError",
+                    "Module58ProtectionGuard"
+                ],
+                "functions": [
+                    "__init__",
+                    "_record_event",
+                    "assert_can_set_active",
+                    "assert_can_unregister",
+                    "assert_registration_allowed",
+                    "bind_gateway",
+                    "evaluate_execution",
+                    "is_bound",
+                    "is_protected_id",
+                    "is_reserved_module_58_identity",
+                    "process_request",
+                    "registered_at",
+                    "security_log"
+                ]
+            }
+        },
+        {
+            "path": "photonic_registry/adapters.py",
+            "runtime": "python",
+            "size": 10211,
+            "sha256": "39cf064a0d67ee9854910b757a61cf4f6f2a01abbb611ffb77f9e518be4f7ab7",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "LegacyPythonOperationSpec"
+                ],
+                "functions": [
+                    "_handle_process_request",
+                    "adapt_central_component",
+                    "adapt_ethics_58_gateway",
+                    "adapt_legacy_instance",
+                    "adapt_python_module"
+                ]
+            }
+        },
+        {
+            "path": "photonic_registry/universal_registry.py",
+            "runtime": "python",
+            "size": 17311,
+            "sha256": "c9a52c95c01554232bf8031731a07c34221f2a58166aad7d4c12d7a6e04022ac",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "UniversalModuleRegistryPy",
+                    "_StoredUniversalModule"
+                ],
+                "functions": [
+                    "__init__",
+                    "_record_audit",
+                    "_to_manifest_entry",
+                    "create_universal_registry_py",
+                    "execute",
+                    "export_manifest",
+                    "export_manifest_json",
+                    "find_by_operation",
+                    "get",
+                    "get_audit_trail",
+                    "has",
+                    "list",
+                    "register",
+                    "register_protected_module_58",
+                    "set_active",
+                    "unregister"
+                ]
+            }
+        },
+        {
+            "path": "photonic_registry/__init__.py",
+            "runtime": "python",
+            "size": 2303,
+            "sha256": "525a4edf13864260d77e0f301561bd28da0227081419a724bed3ccef7a743752",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [],
+                "functions": []
+            }
+        },
+        {
+            "path": "photonic_registry/test_universal_registry.py",
+            "runtime": "python",
+            "size": 9169,
+            "sha256": "97b355bf1cffc6efcdf580744a7a063f2fdda08b54da1f43e987a63842462dec",
+            "inspection": {
+                "valid_syntax": true,
+                "classes": [
+                    "TestUniversalRegistryPhase1",
+                    "_DummyCentralComponent",
+                    "_DummyLegacyEngine"
+                ],
+                "functions": [
+                    "__init__",
+                    "compute",
+                    "test_invalid_contract_rejected",
+                    "test_module_58_mandatory_protection",
+                    "test_non_invasive_adapters_and_manifest_export",
+                    "test_shared_json_contract_parity",
+                    "test_unlimited_registration_and_lookup"
+                ]
+            }
+        }
+    ]
+}

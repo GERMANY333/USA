@@ -1,0 +1,45 @@
+{
+  "modulo": 59,
+  "actualizado_en": "2026-12-17T18:29:43.729697+00:00",
+  "dominios_vinculados": [
+    "fisica_nuclear",
+    "estructuras_moleculares",
+    "rae_nomenclatura",
+    "biologia_celular",
+    "linguistica"
+  ],
+  "conceptos": {
+    "espines": {
+      "estado": "confirmado",
+      "descripcion": "Momento angular intrínseco de partículas (fermiones semienteros, bosones enteros).",
+      "vinculos": [
+        "fisica_nuclear",
+        "estructuras_moleculares"
+      ]
+    },
+    "entrelazamiento_cuantico": {
+      "estado": "confirmado",
+      "descripcion": "Correlación no clásica entre estados cuánticos de dos o más partículas.",
+      "vinculos": [
+        "biologia_celular",
+        "linguistica"
+      ]
+    },
+    "supersimetria": {
+      "estado": "hipotesis",
+      "descripcion": "Simetría propuesta entre bosones y fermiones mediante supercompañeros.",
+      "vinculos": [
+        "fisica_nuclear"
+      ]
+    },
+    "ondas_gravitacionales": {
+      "estado": "confirmado",
+      "descripcion": "Ondulaciones en la curvatura del espacio-tiempo propagadas a velocidad de la luz.",
+      "vinculos": [
+        "fisica_nuclear",
+        "linguistica"
+      ]
+    }
+  },
+  "historial_cambios": []
+}

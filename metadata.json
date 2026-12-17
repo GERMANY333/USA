@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Photonic SDR Studio 40x40",
+  "description": "Photonic Hybrid Engine + SDR 40x40 simulator with MZI laser interference, palindromic matrix, 16x16 feedback core, 20s dual echo delay, and live IQ signal synthesis \u0026 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

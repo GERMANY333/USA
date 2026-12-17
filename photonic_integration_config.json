@@ -1,0 +1,173 @@
+{
+    "modules": [
+        {
+            "module_id": "ethics_58",
+            "name": "Módulo 58 · Ética, Responsabilidad y Autonomía Limitada",
+            "runtime": "typescript",
+            "file": "src/engine/ethics58Engine.ts",
+            "command": [
+                "./node_modules/.bin/tsx",
+                "photonic_ts_bridge.ts"
+            ],
+            "operations": [
+                "process_request",
+                "get_audit_log"
+            ],
+            "dependencies": [],
+            "timeout": 30,
+            "metadata": {
+                "protected_module": 58,
+                "bridge": "photonic_ts_bridge.ts",
+                "category": "governance_ethics"
+            }
+        },
+        {
+            "module_id": "ts_central_engine",
+            "name": "Motor Central Photonic 40x40 (TypeScript Bridge)",
+            "runtime": "typescript",
+            "file": "src/engine/photonicEngine.ts",
+            "command": [
+                "./node_modules/.bin/tsx",
+                "photonic_ts_bridge.ts"
+            ],
+            "operations": [
+                "receive_event",
+                "register_module",
+                "listar_modulos",
+                "listar_eventos"
+            ],
+            "dependencies": [
+                "ethics_58"
+            ],
+            "timeout": 30,
+            "metadata": {
+                "category": "central_coordinator"
+            }
+        },
+        {
+            "module_id": "photonic_knowledge_library_59",
+            "name": "Módulo 59 · Universal Knowledge Library Engine",
+            "runtime": "python",
+            "file": "photonic_universal_knowledge_library.py",
+            "operations": [
+                "status",
+                "list_sources",
+                "search",
+                "sync",
+                "sync_all",
+                "update_due",
+                "history",
+                "restore_version",
+                "execute"
+            ],
+            "dependencies": [
+                "ethics_58",
+                "ts_central_engine"
+            ],
+            "metadata": {
+                "module_number": 59,
+                "database": "photonic_knowledge.db",
+                "category": "knowledge_library"
+            }
+        },
+        {
+            "module_id": "py_phonetic_7_5",
+            "name": "Módulo Fonético 7+5 (Python)",
+            "runtime": "python",
+            "file": "photonic_phonetic_7_5.py",
+            "operations": [
+                "execute"
+            ],
+            "dependencies": [
+                "ethics_58"
+            ],
+            "metadata": {
+                "category": "phonetics_7_5"
+            }
+        },
+        {
+            "module_id": "py_articulated_semantic_philosophical",
+            "name": "Motor Articulado Semántico-Filosófico (Python)",
+            "runtime": "python",
+            "file": "photonic_articulated_semantic_philosophical.py",
+            "operations": [
+                "execute"
+            ],
+            "dependencies": [
+                "py_phonetic_7_5",
+                "ethics_58"
+            ],
+            "metadata": {
+                "category": "semantic_philosophy"
+            }
+        },
+        {
+            "module_id": "ts_hybrid_subatomic_clock",
+            "name": "Reloj Híbrido Subatómico (TypeScript Bridge)",
+            "runtime": "typescript",
+            "file": "src/engine/hybridSubatomicClockEngine.ts",
+            "command": [
+                "./node_modules/.bin/tsx",
+                "photonic_ts_bridge.ts"
+            ],
+            "operations": [
+                "tick",
+                "audit"
+            ],
+            "dependencies": [],
+            "timeout": 30,
+            "metadata": {
+                "category": "temporal_physics"
+            }
+        },
+        {
+            "module_id": "ts_nuclear_binding",
+            "name": "Energía de Enlace Nuclear (TypeScript Bridge)",
+            "runtime": "typescript",
+            "file": "src/engine/nuclearBindingEngine.ts",
+            "command": [
+                "./node_modules/.bin/tsx",
+                "photonic_ts_bridge.ts"
+            ],
+            "operations": [
+                "compare",
+                "compare_detailed",
+                "report"
+            ],
+            "dependencies": [],
+            "timeout": 30,
+            "metadata": {
+                "category": "nuclear_physics"
+            }
+        },
+        {
+            "module_id": "ts_central_medica",
+            "name": "Central Médica Integrada (TypeScript Bridge)",
+            "runtime": "typescript",
+            "file": "src/engine/centralMedicaEngine.ts",
+            "command": [
+                "./node_modules/.bin/tsx",
+                "photonic_ts_bridge.ts"
+            ],
+            "operations": [
+                "buscar_global",
+                "estado",
+                "listar_modulos"
+            ],
+            "dependencies": [
+                "ethics_58"
+            ],
+            "timeout": 30,
+            "metadata": {
+                "category": "biomedical"
+            }
+        }
+    ],
+    "typescript_bridges": {
+        "default_command": [
+            "./node_modules/.bin/tsx",
+            "photonic_ts_bridge.ts"
+        ],
+        "protocol": "stdin_stdout_json"
+    }
+}
